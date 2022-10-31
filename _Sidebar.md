@@ -1,2 +1,2 @@
 Concept
-*[Test]
+* [Test]
