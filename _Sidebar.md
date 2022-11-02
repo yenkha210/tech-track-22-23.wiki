@@ -2,11 +2,9 @@
 
 Onderzoek publieke datasets en voorbeelden van verschillende visualisaties.
 
-https://github.com/boveus/MBTI_API
 https://www.smashingmagazine.com/2022/06/web-design-done-well-delightful-data-visualization-examples/
 https://github.com/prasertcbs/basic-dataset/blob/master/singers.json
-
-populairste starbucks drankjes
+https://github.com/prasertcbs/basic-dataset
 
 Dataset Spotify
 https://github.com/prasertcbs/basic-dataset/blob/master/spotify-daily.csv
