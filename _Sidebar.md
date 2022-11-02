@@ -8,5 +8,8 @@ https://github.com/prasertcbs/basic-dataset/blob/master/singers.json
 
 populairste starbucks drankjes
 
+Dataset Spotify
 https://github.com/prasertcbs/basic-dataset/blob/master/spotify-daily.csv
  
+Datset Disney+
+https://github.com/prasertcbs/basic-dataset/blob/master/disney_plus_titles.csv
