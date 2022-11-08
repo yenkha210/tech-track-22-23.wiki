@@ -9,5 +9,7 @@ https://github.com/prasertcbs/basic-dataset
 Dataset Spotify
 https://github.com/prasertcbs/basic-dataset/blob/master/spotify-daily.csv
  
-Datset Disney+
+Dataset Disney+
 https://github.com/prasertcbs/basic-dataset/blob/master/disney_plus_titles.csv
+
+Mijn voorkeur gaat uit naar de Disney+ dataset.
