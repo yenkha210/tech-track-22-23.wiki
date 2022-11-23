@@ -1,3 +1,12 @@
+Maandag 14 november
+uitzoeken hoe je kan filteren in de console
+
+Woensdag 16 november
+
+
+
+
+
 21 november 2022
 
 Barchart gemaakt met voorbeeld van Vincent
