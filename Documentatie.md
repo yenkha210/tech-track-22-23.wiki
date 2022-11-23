@@ -1,11 +1,9 @@
 Maandag 14 november
-uitzoeken hoe je kan filteren in de console
+uitzoeken hoe je kan filteren in de console op release year en titel
 
 Woensdag 16 november
 
-
-
-
+Ik wil dat je in de array kan zien hoeveel films er zijn uitgebracht elk jaar en hoe ze heten. Dit kan met de strict equality sign.
 
 21 november 2022
 
