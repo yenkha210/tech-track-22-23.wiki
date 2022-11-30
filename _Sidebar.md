@@ -1,9 +1,13 @@
 # Concept
-* [Concept](https://github.com/yenkha210/tech-track-22-23/wiki/Concept)
+* [Concept/Ideas](https://github.com/yenkha210/tech-track-22-23/wiki/Concept/Ideas)
+* [Dataset](https://github.com/yenkha210/tech-track-22-23/wiki/Dataset)
 # Code
 * [Code](https://github.com/yenkha210/tech-track-22-23/wiki/Code)
+* [Libraries](https://github.com/yenkha210/tech-track-22-23/wiki/Libraries)
 # Documentatation
-* [Documentation](https://github.com/yenkha210/tech-track-22-23/wiki/Documentation)
-# Sketchnotes
-* [Documentation](https://github.com/yenkha210/tech-track-22-23/wiki/Documentation)
+* [Process](https://github.com/yenkha210/tech-track-22-23/wiki/Process)
+* [Sketchnotes](https://github.com/yenkha210/tech-track-22-23/wiki/Sketchnotes)
+* [Reflection](https://github.com/yenkha210/tech-track-22-23/wiki/Reflection)
+
+
 
