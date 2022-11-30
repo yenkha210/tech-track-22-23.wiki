@@ -25,17 +25,17 @@ Let myDobbelsteen = new Dobbelsteen();
 Let worp = myDobbelsteen.werp()
 Dobbelsteen heeft nu de waarde van worp
 
-Modules  = import & export
-Functie  = voor 1 taak zoals iets hoofdletter geven
-Libraries zijn verzamelingen van gerelateerde functionaliteiten
+- Modules  = import & export
+- Functie  = voor 1 taak zoals iets hoofdletter geven
+- Libraries zijn verzamelingen van gerelateerde functionaliteiten
 
-g3 = library waarmee verschillende spellen kunnen worden gesimuleerd: bordspellen, kaartspellen enz.
+- g3 = library waarmee verschillende spellen kunnen worden gesimuleerd: bordspellen, kaartspellen enz.
 
 g3 is opgebouwd uit modules:
 
-Bordspel (bevat de API van bordspellen) codeMonkeyIsland, mensErgerJeNiet, ganzebord
+- Bordspel (bevat de API van bordspellen) codeMonkeyIsland, mensErgerJeNiet, ganzebord
 
-Kaartspel bevat de API van kaartspellen) poker, pesten, klaverjassen
+- Kaartspel bevat de API van kaartspellen) poker, pesten, klaverjassen
 
 **CodeMonkeyIsland** 
 
@@ -77,7 +77,7 @@ return: Number
 - Stagger
 
 ## woensdag 16/11/2022
-Gastles Roos Verkade van NOS op 3
+Gastles Roos Verkade van NOS op 3.
 
 Webapplicaties met een nieuwsbericht
 
