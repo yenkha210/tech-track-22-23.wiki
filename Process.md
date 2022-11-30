@@ -1,11 +1,11 @@
-## # Maandag 14 november 2022
+## Maandag 14 november 2022
 Vandaag ging ik uitzoeken hoe je kan filteren in de console op release year en titel.
 
-## # Woensdag 16 november 2022
+## Woensdag 16 november 2022
 
 Ik wil dat je in de array kan zien hoeveelfilms er zijn uitgebracht elk jaar en hoe ze heten. Dit kan met de strict equality sign.
 
-## # Woensdag 18 november 2022
+## Woensdag 18 november 2022
 
 ## Maandag 21 november 2022
 
