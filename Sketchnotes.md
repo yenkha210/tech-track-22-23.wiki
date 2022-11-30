@@ -1,7 +1,7 @@
 ## woensdag 26/10/2022
 
 - SVG = Scalable Vector Graphic
-- <svg>
+- svg tag
 - G tag is soort van div
 - G tag is om groep te maken
 - SVG Path builder
