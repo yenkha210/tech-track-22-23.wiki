@@ -1,22 +1,22 @@
 ## woensdag 26/10/2022
 
-SVG = Scalable Vector Graphic.
-<svg>
-G tag is soort van div.
-G tag is om groep te maken.
-SVG Path builder
+- SVG = Scalable Vector Graphic
+- <svg>
+- G tag is soort van div
+- G tag is om groep te maken
+- SVG Path builder
 
 ## vrijdag 28/10/2022
 
-Met .map kan je ieder item uit een array aanpassen.
-Bv. string aanpassen naar cijfer.
-Met .filter kan je zien wat er niet bij past in een array.
-Returns gebruik je om dingen terug te geven.
-Reduce
-Met ForEach kan je loopen.
-Je kan een chain maken van al deze array methodes.
-Implicit import met {}.
-Default import zonder {}.
+- Met .map kan je ieder item uit een array aanpassen
+- Bv. string aanpassen naar cijfer
+- Met .filter kan je zien wat er niet bij past in een array
+- Returns gebruik je om dingen terug te geven
+- Reduce
+- Met ForEach kan je loopen
+- Je kan een chain maken van al deze array methodes
+- Implicit import met {}.
+- Default import zonder {}.
 
 ## vrijdag 4/11/2022
 
@@ -69,10 +69,40 @@ return: Number
 
 ## woensdag 9/11/2022
 
-Scales in D3
-
-“D3 in Depth” opzoeken als je tijdlijn wil maken > scale function
+- Scales in D3
+- “D3 in Depth” opzoeken als je tijdlijn wil maken > scale function
 
 ## woensdag 14/11/2022
 - GreenSock is een library voor javascript animations
 - Stagger
+
+## woensdag 16/11/2022
+Gastles Roos Verkade van NOS op 3
+
+Webapplicaties met een nieuwsbericht
+
+- Wat wil je eigenlijk vertellen?
+
+- Wat is je centrale vraag?
+
+- Wie is je doelgroep?
+
+- Hoelang kunnen ze hun aandacht houden?
+
+- Maak je vraag specifiek
+
+- Beeld laten zien zonder nummers te noemen
+
+- Plaatjes en filters
+
+- Hoeveel tijd heb ik
+
+- Welke data mis ik
+
+- Welke techniek wil ik gebruiken? 
+
+- View & nux/nuks
+
+- Lotti files library
+
+- function over form
