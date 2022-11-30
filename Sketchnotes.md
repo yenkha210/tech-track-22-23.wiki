@@ -112,16 +112,12 @@ Webapplicaties met een nieuwsbericht
 GeoMap
 
 ## vrijdag 25/11/2022
-npm run build
-
-vite
-
-vercel hiermee kan je je project live zetten, pushen naar github en zo wordt je website geüpload
-
-continuous deployment heet deze manier
-
-netlify
+- npm run build
+- vite
+- vercel hiermee kan je je project live zetten, pushen naar github en zo wordt je website geüpload
+- continuous deployment heet deze manier
+- netlify
 
 github actions> settings >pages> actions > workflow
 
-met .select nieuwe dataset uploaden
+- met .select nieuwe dataset uploaden
