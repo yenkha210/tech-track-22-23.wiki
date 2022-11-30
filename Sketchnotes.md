@@ -1,4 +1,4 @@
-##W1 woensdag 26/10/2022
+## W1 woensdag 26/10/2022
 
 SVG = Scalable Vector Graphic
 <svg>
@@ -7,7 +7,7 @@ G tag is om groep te maken
 <circle> & <path> maken een smiley
 SVG <Path> builder
 
-##W1 vrijdag 28/10/2022
+## W1 vrijdag 28/10/2022
 
 Met .map kan je ieder item uit een array aanpassen
 Bv. string aanpassen naar cijfer
