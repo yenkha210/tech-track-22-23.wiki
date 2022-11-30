@@ -68,3 +68,11 @@ werp() - simuleert het eenmaal werpen van een dobbelsteen
 return: Number
 
 ## woensdag 9/11/2022
+
+Scales in D3
+
+“D3 in Depth” opzoeken als je tijdlijn wil maken > scale function
+
+## woensdag 14/11/2022
+- GreenSock is een library voor javascript animations
+- Stagger
