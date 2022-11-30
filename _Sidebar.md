@@ -6,7 +6,7 @@
 * [Libraries](https://github.com/yenkha210/tech-track-22-23/wiki/Libraries)
 # Documentation
 * [Process](https://github.com/yenkha210/tech-track-22-23/wiki/Process)
-* [Recources(https://github.com/yenkha210/tech-track-22-23/wiki/Recources)
+* [Recources](https://github.com/yenkha210/tech-track-22-23/wiki/Recources)
 * [Sketchnotes](https://github.com/yenkha210/tech-track-22-23/wiki/Sketchnotes)
 * [Reflection](https://github.com/yenkha210/tech-track-22-23/wiki/Reflection)
 
