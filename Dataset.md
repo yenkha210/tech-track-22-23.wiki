@@ -1,4 +1,4 @@
-Onderzoek publieke datasets en voorbeelden van verschillende visualisaties.
+Onderzoek publieke datasets 
 
 - https://github.com/prasertcbs/basic-dataset/blob/master/singers.json
 - https://github.com/prasertcbs/basic-dataset/blob/master/spotify-daily.csv
@@ -8,3 +8,6 @@ Mijn voorkeur gaat uit naar de Disney+ dataset.
 https://github.com/prasertcbs/basic-dataset/blob/master/disney_plus_titles.csv
 
 ![image](https://user-images.githubusercontent.com/90218478/204922419-5c0444d9-dbbe-4cc0-b8f7-1b3f4ff18001.png)
+
+![image](https://user-images.githubusercontent.com/90218478/204922621-162bc655-beac-47a6-9f24-dedbfc70706c.png)
+
