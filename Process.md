@@ -1,4 +1,5 @@
-## Maandag 14 november 2022
+# Week 4
+## Week Maandag 14 november 2022
 Vandaag ging ik uitzoeken hoe je kan filteren in de console op release year en titel.
 
 ## Woensdag 16 november 2022
@@ -7,6 +8,7 @@ Ik wil dat je in de array kan zien hoeveelfilms er zijn uitgebracht elk jaar en 
 
 ## Woensdag 18 november 2022
 
+# Week 5
 ## Maandag 21 november 2022
 
 Bar chart gemaakt met voorbeeld van Vincent codepen
@@ -21,6 +23,7 @@ Nu moet ik nog weten hoe je groepjes kan maken van de jaartallen zodat je kunt f
 ## Vrijdag 25 november 2022
 Groepjes maken met buttons
 
+# Week 6
 ## Maandag 28 november 2022
 ## Woensdag 30 november 2022
 
