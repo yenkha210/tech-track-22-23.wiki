@@ -1,4 +1,4 @@
-## woensdag 26/10/2022
+## Woensdag 26/10/2022
 
 - SVG = Scalable Vector Graphic
 - svg tag
@@ -6,7 +6,7 @@
 - G tag is om groep te maken
 - SVG Path builder
 
-## vrijdag 28/10/2022
+## Vrijdag 28/10/2022
 
 - Met .map kan je ieder item uit een array aanpassen
 - Bv. string aanpassen naar cijfer
@@ -19,7 +19,7 @@
 - Default import zonder {}.
 
 
-## vrijdag 4/11/2022
+## Vrijdag 4/11/2022
 
 Bij hergebruik van code gebruik je new
 Let myDobbelsteen = new Dobbelsteen();
@@ -68,16 +68,16 @@ werp() - simuleert het eenmaal werpen van een dobbelsteen
 
 return: Number
 
-## woensdag 9/11/2022
+## Woensdag 9/11/2022
 
 - Scales in D3
 - “D3 in Depth” opzoeken als je tijdlijn wil maken > scale function
 
-## woensdag 14/11/2022
+## Woensdag 14/11/2022
 - GreenSock is een library voor javascript animations
 - Stagger
 
-## woensdag 16/11/2022
+## Woensdag 16/11/2022
 Gastles Roos Verkade van NOS op 3.
 
 Webapplicaties met een nieuwsbericht
@@ -108,10 +108,10 @@ Webapplicaties met een nieuwsbericht
 
 - function over form
 
-## maandag 21/11/2022
+## Maandag 21/11/2022
 GeoMap
 
-## vrijdag 25/11/2022
+## Vrijdag 25/11/2022
 - npm run build
 - vite
 - vercel hiermee kan je je project live zetten, pushen naar github en zo wordt je website geüpload
