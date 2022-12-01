@@ -1,6 +1,7 @@
-# Week 4
-## Week Maandag 14 november 2022
-Vandaag ging ik uitzoeken hoe je kan filteren in de console op release year en titel.
+## Week 3
+Datasheet ingeladen 
+## Week 4
+Deze week ging ik uitzoeken hoe je kan filteren in de console op release year en titel.
 
 ## Woensdag 16 november 2022
 
@@ -26,5 +27,7 @@ Groepjes maken met buttons
 # Week 6
 ## Maandag 28 november 2022
 ## Woensdag 30 november 2022
+filterfunctie gemaakt
+
 
 
