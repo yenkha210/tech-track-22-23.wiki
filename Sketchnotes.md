@@ -109,7 +109,7 @@ Webapplicaties met een nieuwsbericht
 - function over form
 
 ## Maandag 21/11/2022
-GeoMap
+- GeoMap
 
 ## Vrijdag 25/11/2022
 - npm run build
