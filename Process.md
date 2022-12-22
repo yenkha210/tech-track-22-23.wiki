@@ -5,7 +5,7 @@ Deze week ging ik uitzoeken hoe je kan filteren in de console op release year en
 
 ## Woensdag 16 november 2022
 
-Ik wil dat je in de array kan zien hoeveelfilms er zijn uitgebracht elk jaar en hoe ze heten. Dit kan met de strict equality sign.
+Ik wil dat je in de array kan zien hoeveel films er zijn uitgebracht elk jaar en hoe ze heten. Dit kan met de strict equality sign.
 
 ## Woensdag 18 november 2022
 
