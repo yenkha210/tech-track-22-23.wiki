@@ -13,5 +13,5 @@ Later is de dataset ingeladen als json file. Nadat ik de json file had ingeladen
 
 ![image](https://user-images.githubusercontent.com/90218478/204922419-5c0444d9-dbbe-4cc0-b8f7-1b3f4ff18001.png)
 
-![image](https://user-images.githubusercontent.com/90218478/204922621-162bc655-beac-47a6-9f24-dedbfc70706c.png)
+
 
