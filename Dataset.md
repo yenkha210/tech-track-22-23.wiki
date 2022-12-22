@@ -10,7 +10,7 @@ https://github.com/prasertcbs/basic-dataset/blob/master/disney_plus_titles.csv
 Deze dataset was eerst ingeladen als csv file. Dat bleek niet zo handig te zijn omdat ik niet echt mijn dataset makkelijk kon vinden. 
 Later is de dataset opgeslagen en ingeladen als json file.
 
-![image](https://user-images.githubusercontent.com/90218478/204922419-5c0444d9-dbbe-4cc0-b8f7-1b3f4ff18001.png)
+
 
 
 
