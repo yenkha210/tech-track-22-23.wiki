@@ -6,11 +6,11 @@ Ik wil dat je in de array kan zien hoeveel films er zijn uitgebracht elk jaar en
 
 ## Week 5
 Bar chart gemaakt met voorbeeld van Vincent codepen
-## Woensdag 23 november 2022
+
 
 Om te kunnen tellen hoeveel films/tv shows Disney ieder jaar heeft uitgebracht: 
 https://stackoverflow.com/questions/51067921/javascript-count-key-value-pairs 
-Nu moet ik nog weten hoe je groepjes kan maken van de jaartallen zodat je kunt filteren robert hulp
+Nu moet ik nog weten hoe je groepjes kan maken van de jaartallen zodat je kunt filteren Robert hulp
 Groepjes maken met buttons
 
 ## Week 6
