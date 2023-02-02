@@ -1,3 +1,7 @@
+## Week 1
+Inspiratie opdoen en leren over SVG tag
+## Week 2
+Thema zoeken voor API
 ## Week 3
 Datasheet ingeladen 
 ## Week 4
