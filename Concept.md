@@ -1,5 +1,3 @@
-# Concept
-
 ## Inspiratie
 ![Frame 3](https://user-images.githubusercontent.com/90218478/209146835-dc8f1f66-50f6-457e-a02c-81d0eaa5d1e4.png)
 
