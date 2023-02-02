@@ -4,7 +4,7 @@ Datasheet ingeladen
 Deze week ging ik uitzoeken hoe je kan filteren in de console op release year en titel.
 Ik wil dat je in de array kan zien hoeveel films er zijn uitgebracht elk jaar en hoe ze heten. Dit kan met de strict equality sign.
 
-# Week 5
+## Week 5
 Bar chart gemaakt met voorbeeld van Vincent codepen
 ## Woensdag 23 november 2022
 
@@ -13,7 +13,7 @@ https://stackoverflow.com/questions/51067921/javascript-count-key-value-pairs
 Nu moet ik nog weten hoe je groepjes kan maken van de jaartallen zodat je kunt filteren robert hulp
 Groepjes maken met buttons
 
-# Week 6
+## Week 6
 filterfunctie gemaakt
 
 
