@@ -8,7 +8,7 @@
 * [Deployment](https://github.com/yenkha210/tech-track-22-23/wiki/_new)
 
 # Meta
-* [Process](https://github.com/yenkha210/tech-track-22-23/wiki/Process)
+* [Proces](https://github.com/yenkha210/tech-track-22-23/wiki/Proces)
 * [Resources](https://github.com/yenkha210/tech-track-22-23/wiki/Resources)
 * [Sketchnotes](https://github.com/yenkha210/tech-track-22-23/wiki/Sketchnotes)
 * [Reflection](https://github.com/yenkha210/tech-track-22-23/wiki/Reflection)
