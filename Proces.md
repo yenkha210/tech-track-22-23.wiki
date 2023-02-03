@@ -13,7 +13,7 @@ Ik wil dat je in de array specifiek kan zien hoeveel films er zijn uitgebracht p
 Vertoon alle films & series uit het jaar 2020 (=== strict equality sign). 
 
 ## Week 5
-Bar chart gemaakt met voorbeeld van Vincent z'n codepen voorbeeld.
+Bar chart gemaakt met voorbeeld van Vincent z'n codepen.
 
 Om te kunnen tellen hoeveel films/tv shows Disney ieder jaar heeft uitgebracht: 
 https://stackoverflow.com/questions/51067921/javascript-count-key-value-pairs 
