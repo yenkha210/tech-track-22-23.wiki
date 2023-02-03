@@ -5,7 +5,7 @@
 * [Fetch](https://github.com/yenkha210/tech-track-22-23/wiki/Fetch)
 * [Code](https://github.com/yenkha210/tech-track-22-23/wiki/Code)
 * [Libraries](https://github.com/yenkha210/tech-track-22-23/wiki/Libraries)
-* [Deployment](https://github.com/yenkha210/tech-track-22-23/wiki/Libraries)
+* [Deployment](https://github.com/yenkha210/tech-track-22-23/wiki/_new)
 
 # Meta
 * [Process](https://github.com/yenkha210/tech-track-22-23/wiki/Process)
