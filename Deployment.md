@@ -10,4 +10,4 @@ Dit is een gratis deployment applicatie.
 * Klik op import
 * Klik op deploy
 
-En typ ook in npm run build 
+En typ ook in npm run build in je terminal
