@@ -2,6 +2,6 @@
 
 Om het project online te krijgen heb ik gewerkt met Vercel. Dit is een gratis deployment applicatie waarmee je github repository kan linken en online zetten.
 
-### installatie
+## Installatie
 Je maakt een account aan via deze link:https://vercel.com/signup
 Daarna typ je in je terminal in: npm run build 
