@@ -14,15 +14,17 @@ Ik wil dat je in de array specifiek kan zien hoeveel films er zijn uitgebracht e
 ## Week 5
 Bar chart gemaakt met voorbeeld van Vincent codepen.
 
-
 Om te kunnen tellen hoeveel films/tv shows Disney ieder jaar heeft uitgebracht: 
 https://stackoverflow.com/questions/51067921/javascript-count-key-value-pairs 
 
-Nu moet ik nog weten hoe je groepjes kan maken van de jaartallen zodat je kunt filteren Robert hulp
-Groepjes maken met buttons.
+Met de link hierboven hadden we uitgezocht hoe je alle titels kunt gaan optellen in de console.
+
+
+Nu moet ik nog weten hoe je groepjes kan maken van de jaartallen zodat je kunt filteren. Van Robert kreeg ik hulp hoe je 
+groepjes kan maken met buttons. Ik heb in html buttons gemaakt van elk jaartalknopje en die verbonden met const groepjes in script. In die const zitten allemaal groepjes die weer verbonden zijn met function filterfilms. Dit is allemaal verbonden met elkaar zodat wanneer je op een knop drukt bv. 1930, alleen data verschijnen tussen 1929 en 1940. Met de && operator. Alleen die data wordt gepusht als opdracht. Dit gebeurd allemaal nog in de console.
 
 ## Week 6
-filterfunctie gemaakt
+Deze week wil ik dat wanneer je op een knop drukt, de bars verschijnen met de bijbehorende data. Hiervoor is function update aangemaakt.
 
 
 
