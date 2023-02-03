@@ -27,6 +27,17 @@ groepjes kan maken met buttons. Ik heb in html buttons gemaakt van elk jaartalkn
 
 ## Week 6
 Deze week wil ik dat wanneer je op een knop drukt, de bars verschijnen met de bijbehorende data. Hiervoor is function update aangemaakt.
+update(groepjes);
+        d3.selectAll("button")
+
+        .on("click", e => {
+
+            update(groepjes, true, e.target.value);
+
+        });
+Je zegt true want btn pressed is ja, als hij ingedrukt is dan wil je dat de actie uitgevoerd wordt. Daarom zeg je true en niet false. En bij e.target.value pakt die de value van de groepjes uit de html.
+
+Verder heb ik in deze laatste week ook wat meer styling toegevoegd zoals de animatie achtergrond. 
 
 
 
