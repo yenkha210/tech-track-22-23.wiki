@@ -74,7 +74,7 @@ return: Number
 - “D3 in Depth” opzoeken als je tijdlijn wil maken > scale function
 
 ## Woensdag 14/11/2022
-- GreenSock is een library voor javascript animations
+- GreenSock is een library voor JavaScript animations
 - Stagger
 
 ## Woensdag 16/11/2022
