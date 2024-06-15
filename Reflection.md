@@ -11,7 +11,7 @@ Ik ben er trots op dat hij het doet.
 ## Wat kon beter?
 Ik had eerst een blauwe hoover kleur voor wanneer je met de muis over de bar heen gaat maar die werkte op een gegeven moment niet meer en ik weet niet hoe het komt. 
 Van Vincent kreeg ik nog wat feedback:
-Feedback:
+
 * Position sticky 
 * Sticky header
 * Display none voor de bars
